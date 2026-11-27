@@ -1,3 +1,11 @@
-# Google-Maps-Embed-Project
+# Google Maps Embed in React
 
-![Google-Maps-Embed-Project](Google-Maps-Embed-Project.gif)
+A React component demonstrating responsive Google Maps iframe integration.
+
+## Tech Stack
+
+- JavaScript, CSS3, React
+
+## Preview
+
+![Google Maps Embed in React Preview](Google-Maps-Embed-Project.gif)
